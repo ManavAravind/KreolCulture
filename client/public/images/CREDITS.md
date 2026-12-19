@@ -18,6 +18,14 @@ All story (`1200×800`) and product (`800×800`) images are stored locally under
 | `reclaiming-creole-architecture-gingerbread-houses.jpg` | Restored historic tropical Creole gingerbread house with carved fretwork verandas and shutters | Custom editorial artwork generated for KreolCulture |
 | `street-markets-of-castries-spices-songs.jpg` | Covered Caribbean market hall with mangoes, plantains, cinnamon bark, and spice sacks | Custom editorial artwork generated for KreolCulture |
 | `echoes-of-maloya-youth-ensembles-reunion.jpg` | Traditional Réunionnais *kayamb* percussion shaker crafted from cane stalks | David Monniaux via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kayamb_dsc01292.jpg) — CC BY-SA 3.0 |
+| `shipwrights-of-praslin-wooden-boatbuilders.jpg` | Traditional wooden boatbuilder workshop with hand planes and timber planks | [Unsplash](https://images.unsplash.com/photo-1669829296984-de54b928726f) — Unsplash License |
+| `rara-processions-and-rhythm-of-spring-haiti.jpg` | Haitian spring street carnival procession with dancers and fire performer | Guerinault L via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Souffle_de_feu.jpg) — CC BY-SA 4.0 |
+| `vanilla-clove-trails-reunion-sainte-suzanne.jpg` | Climbing *Vanilla fragrans* orchid vine with maturing vanilla seed pods | Pierre André Leclercq via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CIC_Farm_Hingurakgoda_%28Sri_Lanka%29_en2015_%2816%29.jpg) — CC BY 4.0 |
+| `doubles-bokit-and-fried-dough-caribbean-street-food.jpg` | Bustling Trinidadian doubles street vendor cart with flatbreads and spiced chickpeas | Kalamazadkhan via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Doubles_%28Food%29%2C_Trinidad_%26_Tobago.jpg) — CC BY-SA 3.0 |
+| `bouyon-and-cadence-lypso-dominica-dancefloors.jpg` | Live Caribbean brass and saxophone ensemble performing under warm stage lighting | [Unsplash](https://images.unsplash.com/photo-1415201364774-f6f0bb35f28f) — Unsplash License |
+| `compass-and-kreyol-brass-new-orleans-haiti-bridge.jpg` | Street brass band playing trumpets and trombone at Frenchmen & Decatur, New Orleans | [Unsplash](https://images.unsplash.com/photo-1560110734-f03640ca8eda) — Unsplash License |
+| `kreyol-immersion-gardens-and-youth-libraries-saint-lucia.jpg` | Lush community garden pathway leading to an open-air reading gazebo | [Unsplash](https://images.unsplash.com/photo-1585320806297-9794b3e4eeae) — Unsplash License |
+| `walking-grand-anse-and-spice-estates-grenada.jpg` | Cascading tropical rainforest waterfall framed by ferns and stone bridge | [Unsplash](https://images.unsplash.com/photo-1433086966358-54859d0ed716) — Unsplash License |
 
 ## Shop Products (`client/public/images/products/`)
 

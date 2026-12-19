@@ -173,6 +173,7 @@ Mern/
    cd server
    npm run seed
    ```
+   *(Populates 20 stories — 18 published across all 8 categories plus 2 drafts — 6 shop products, 3 contact inquiries, and 2 demo accounts.)*
 
 4. **Start both development servers in separate terminals:**
    ```bash
