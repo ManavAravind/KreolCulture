@@ -283,12 +283,12 @@ export const StoryEditorModal = ({
               </label>
               <input
                 id="story-cover"
-                type="url"
+                type="text"
                 value={form.coverImage}
                 onChange={(e) =>
                   setForm((prev) => ({ ...prev, coverImage: e.target.value }))
                 }
-                placeholder="https://..."
+                placeholder="https://... or /images/stories/..."
                 className="mt-1 w-full rounded-xl border border-line bg-white px-3.5 py-2 text-sm text-ink focus:border-teal focus:outline-none"
               />
               {apiErrors.coverImage && (

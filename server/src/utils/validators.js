@@ -17,8 +17,12 @@ const isValidOptionalUrl = (val) => {
   if (typeof val !== "string") {
     return false;
   }
+  const trimmed = val.trim();
+  if (trimmed.startsWith("/images/")) {
+    return true;
+  }
   try {
-    const parsed = new URL(val.trim());
+    const parsed = new URL(trimmed);
     return parsed.protocol === "http:" || parsed.protocol === "https:";
   } catch {
     return false;

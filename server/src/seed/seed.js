@@ -432,7 +432,7 @@ const runSeed = async () => {
 
     for (const item of storyFixtures) {
       const readTimeMinutes = estimateReadTime(item.content);
-      const coverImage = `https://picsum.photos/seed/kreol-${item.slug}/1200/800`;
+      const coverImage = `/images/stories/${item.slug}.jpg`;
 
       const story = await Story.findOneAndUpdate(
         { slug: item.slug },
@@ -479,7 +479,7 @@ const runSeed = async () => {
     }
 
     for (const item of PRODUCT_FIXTURES) {
-      const image = `https://picsum.photos/seed/kreol-shop-${item.slug}/800/800`;
+      const image = `/images/products/${item.slug}.jpg`;
 
       await Product.findOneAndUpdate(
         { slug: item.slug },

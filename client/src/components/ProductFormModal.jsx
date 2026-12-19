@@ -207,12 +207,12 @@ export const ProductFormModal = ({
               </label>
               <input
                 id="prod-image"
-                type="url"
+                type="text"
                 value={form.image}
                 onChange={(e) =>
                   setForm((prev) => ({ ...prev, image: e.target.value }))
                 }
-                placeholder="https://..."
+                placeholder="https://... or /images/products/..."
                 className="mt-1 w-full rounded-xl border border-line bg-white px-3.5 py-2 text-sm text-ink focus:border-teal focus:outline-none"
               />
               {apiErrors.image && (
